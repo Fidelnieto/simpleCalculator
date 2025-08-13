@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+input {
+  border-radius: 10px;
+  border: solid 0.1px;
+  padding: 3px 0px 3px 10px;
+  margin: 10px 10px 10px 10px;
+  text-align: center;
+}
+
+button {
+  border-radius: 5px;
+  border: solid 0.1px;
+  padding: 3px 3px 3px 3px;
+  margin: 10px 10px 10px 10px;
+}
+
+#calculatorSet {
+  background-color: lightblue;
+  border-radius: 5px;
+  padding: 10px 10px 10px 10px;
+}
+
+#calculatorScreen {
+  background-color: antiquewhite;
+  text-align: end;
+  padding: 5px 5px 5px 5px;
+  width: 88%;
+}
+
+#calculatorSet > button {
+  width: 40px;
+}
+
+#calculatorSet > button:hover {
+  transform: scale(1.2);
+}
